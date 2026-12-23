@@ -27,7 +27,7 @@
 ## 함께 쓰는 자원
 
 - 포트와 개발용 데이터는 worktree마다 따로 쓴다.
-- Android 가상 기기는 하나다. 내가 켠 기기는 끝나면 `orca emulator shutdown`으로 끈다. 내가 켜지 않은 기기가 켜져 있으면 쓰지 않고 보고한다.
+- Android 가상 기기는 `bom_medium_phone_api36` 하나만 쓴다. 내가 켠 기기는 끝나면 `orca emulator shutdown`으로 끈다. 내가 켜지 않은 기기가 켜져 있으면 쓰지 않고 보고한다.
 
 ## PR
 
