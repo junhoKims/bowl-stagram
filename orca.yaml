@@ -1,0 +1,5 @@
+scripts:
+  setup: |
+    # 뼈대가 생기기 전에는 설치할 것이 없어 건너뛴다
+    [ ! -f pnpm-lock.yaml ] || pnpm install --frozen-lockfile
+setupAgentStartupPolicy: wait-for-setup
